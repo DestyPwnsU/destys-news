@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-17T06:05:00Z",
+  "items": [
+    {
+      "id": "2026-12-16-live-data-preview",
+      "date": "2026-12-16",
+      "category": "Modular Dashboard",
+      "title": "Live data preview connects weather, headlines and creator updates",
+      "body": "Desty's Modular Dashboard now reads Open-Meteo weather, Wikipedia In the News headlines and this public creator feed without rebuilding the wallpaper. Doughcon remains a manual creator indicator with an as-of date.",
+      "image": "media/2026-12-16-dashboard-banner.png"
+    },
+    {
+      "id": "2026-12-16-creator-feed-online",
+      "date": "2026-12-16",
+      "category": "Desty's News",
+      "title": "Creator updates move to a separate public feed",
+      "body": "Desty's News entries and the Doughcon value live in this public content repository so they can be updated independently of the private dashboard source. Only public announcements and rights-cleared media belong here."
+    },
+    {
+      "id": "2026-12-16-planning-decisions",
+      "date": "2026-12-16",
+      "category": "Modular Dashboard",
+      "title": "Planning decisions recorded for the first release",
+      "body": "The first dashboard release uses a hybrid terminal layout, a local clock, Open-Meteo weather, general-news headlines and a separate public feed for Desty's News and manual Doughcon updates."
+    }
+  ]
+}
