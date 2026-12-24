@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-24T05:19:13Z",
+  "publishedBy": "Desty",
+  "revision": 4,
+  "producer": {
+    "name": "Desty's Signal Tracker",
+    "version": "0.1.16"
+  },
+  "signals": [
+    {
+      "id": "doughcon",
+      "name": "Doughcon",
+      "status": "manual",
+      "value": 31.0,
+      "unit": "index",
+      "min": 0.0,
+      "max": 200.0,
+      "level": "calibrating",
+      "label": "Calibrating",
+      "asOf": "2026-12-21T18:00:00Z",
+      "updatedAt": "2026-12-24T05:19:13Z",
+      "nextUpdateAt": "2026-12-24T05:30:00Z",
+      "note": "Calibrating baseline (0/6 samples for this context).",
+      "source": "Desty's Doughcon Signal",
+      "sourceId": "manual",
+      "credit": "Desty's Doughcon tracking"
+    }
+  ]
+}
