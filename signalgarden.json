@@ -1,27 +1,27 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T06:00:00Z",
+  "updatedAt": "2026-12-24T06:00:14Z",
   "publishedBy": "Desty",
-  "revision": 6,
+  "revision": 7,
   "producer": {
     "name": "Desty's Signal Tracker",
-    "version": "0.1.18"
+    "version": "0.1.20"
   },
   "signals": [
     {
       "id": "doughcon",
       "name": "Doughcon",
       "status": "manual",
-      "value": 31.0,
-      "unit": "index",
-      "min": 0.0,
-      "max": 200.0,
-      "level": "calibrating",
-      "label": "Calibrating",
-      "asOf": "2026-12-21T18:00:00Z",
-      "updatedAt": "2026-12-24T06:00:00Z",
+      "value": null,
+      "unit": "/ 5",
+      "min": 1.0,
+      "max": 5.0,
+      "level": "unknown",
+      "label": "Unknown",
+      "asOf": "2026-12-24T06:00:14Z",
+      "updatedAt": "2026-12-24T06:00:14Z",
       "nextUpdateAt": "2026-12-24T06:30:00Z",
-      "note": "Calibrating baseline (0/6 samples for this context).",
+      "note": "No Doughcon level set yet. Add a level from 1 to 5 in the Doughcon tab of the tracker.",
       "source": "Desty's Doughcon Signal",
       "sourceId": "manual",
       "credit": "Desty's Doughcon tracking"
