@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T08:00:00Z",
+  "updatedAt": "2026-12-24T21:30:00Z",
   "publishedBy": "Desty",
-  "revision": 10,
+  "revision": 13,
   "producer": {
     "name": "Desty's Signal Tracker",
     "version": "0.1.20"
@@ -18,9 +18,9 @@
       "max": 5.0,
       "level": "unknown",
       "label": "Unknown",
-      "asOf": "2026-12-24T08:00:00Z",
-      "updatedAt": "2026-12-24T08:00:00Z",
-      "nextUpdateAt": "2026-12-24T08:30:00Z",
+      "asOf": "2026-12-24T21:30:00Z",
+      "updatedAt": "2026-12-24T21:30:00Z",
+      "nextUpdateAt": "2026-12-24T22:00:00Z",
       "note": "No Doughcon level set yet. Add a level from 1 to 5 in the Doughcon tab of the tracker.",
       "source": "Desty's Doughcon Signal",
       "sourceId": "manual",
