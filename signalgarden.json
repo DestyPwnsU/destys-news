@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-24T23:00:00Z",
+  "updatedAt": "2026-12-25T22:30:01Z",
   "publishedBy": "Desty",
-  "revision": 18,
+  "revision": 20,
   "producer": {
     "name": "Desty's Signal Tracker",
-    "version": "0.1.20"
+    "version": "0.1.22"
   },
   "signals": [
     {
@@ -19,8 +19,8 @@
       "level": "elevated",
       "label": "Elevated",
       "asOf": "2026-12-24T21:52:07Z",
-      "updatedAt": "2026-12-24T23:00:00Z",
-      "nextUpdateAt": "2026-12-24T23:30:00Z",
+      "updatedAt": "2026-12-25T22:30:01Z",
+      "nextUpdateAt": "2026-12-25T23:00:00Z",
       "note": "Doughcon is a manual 1-5 level: 5 is calm and 1 is tightened. Desty updates it by hand. 3 / 5 is Elevated.",
       "source": "Desty's Doughcon Signal",
       "sourceId": "manual",
