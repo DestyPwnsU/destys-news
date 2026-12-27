@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-27T21:59:59Z",
+  "updatedAt": "2026-12-27T22:07:28Z",
   "publishedBy": "Desty",
-  "revision": 69,
+  "revision": 70,
   "producer": {
     "name": "Desty's Signal Tracker",
-    "version": "0.1.29"
+    "version": "0.1.22"
   },
   "signals": [
     {
@@ -19,11 +19,12 @@
       "level": "quiet",
       "label": "Quiet",
       "asOf": "2026-12-27T03:03:42Z",
-      "updatedAt": "2026-12-27T21:59:59Z",
-      "nextUpdateAt": "2026-12-27T22:00:00Z",
-      "note": "Saved 4 / 5 on 2026-12-27T03:03:42Z. Fallback until three restaurants report live and usual activity together. 5 is calm and 1 is the busiest step.",
-      "source": "Desty's Signal Tracker",
-      "credit": "Desty's Signal Tracker",
+      "updatedAt": "2026-12-27T22:07:28Z",
+      "nextUpdateAt": "2026-12-27T22:30:00Z",
+      "note": "Doughcon is a manual 1-5 level: 5 is calm and 1 is tightened. Desty updates it by hand. 4 / 5 is Quiet.",
+      "source": "Desty's Doughcon Signal",
+      "sourceId": "manual",
+      "credit": "Desty's Doughcon tracking",
       "trend": [
         3.0,
         4.0
