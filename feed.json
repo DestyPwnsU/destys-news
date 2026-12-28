@@ -1,28 +1,20 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T06:05:00Z",
+  "updatedAt": "2026-12-28T06:30:00Z",
   "items": [
     {
-      "id": "2026-12-16-live-data-preview",
-      "date": "2026-12-16",
+      "id": "2026-12-25-dashboard-on-steam-workshop",
+      "date": "2026-12-25",
       "category": "Modular Dashboard",
-      "title": "Live data preview connects weather, headlines and creator updates",
-      "body": "Desty's Modular Dashboard now reads Open-Meteo weather, Wikipedia In the News headlines and this public creator feed without rebuilding the wallpaper. Doughcon remains a manual creator indicator with an as-of date.",
-      "image": "media/2026-12-16-dashboard-banner.png"
+      "title": "Desty's Modular Dashboard is on Steam Workshop: https://steamcommunity.com/sharedfiles/filedetails/?id=3863270750",
+      "body": "The first public release (v1.0.0) is live on Steam Workshop for Wallpaper Engine. It has 16 widgets, including Clock, Weather, Headlines, Audio Visualizer, Gamer Radar, Horizon, Daily Omen and Signal Nexus. Give each monitor its own color theme, drag and resize widgets freely or snap them to a grid, save layouts and lock edits. Subscribe from the link in the title."
     },
     {
-      "id": "2026-12-16-creator-feed-online",
-      "date": "2026-12-16",
-      "category": "Desty's News",
-      "title": "Creator updates move to a separate public feed",
-      "body": "Desty's News entries and the Doughcon value live in this public content repository so they can be updated independently of the private dashboard source. Only public announcements and rights-cleared media belong here."
-    },
-    {
-      "id": "2026-12-16-planning-decisions",
-      "date": "2026-12-16",
-      "category": "Modular Dashboard",
-      "title": "Planning decisions recorded for the first release",
-      "body": "The first dashboard release uses a hybrid terminal layout, a local clock, Open-Meteo weather, general-news headlines and a separate public feed for Desty's News and manual Doughcon updates."
+      "id": "2026-12-25-iconxray-v1-0-1",
+      "date": "2026-12-25",
+      "category": "Other projects",
+      "title": "IconXray v1.0.1 is out: https://github.com/DestyPwnsU/IconXray/releases/latest",
+      "body": "IconXray hides Windows desktop icons until your mouse gets close, so your wallpaper and dashboard widgets stay clear. It is a separate, optional download and the dashboard works on its own. Get the latest build from the link in the title."
     }
   ]
 }

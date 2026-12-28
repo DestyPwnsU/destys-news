@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-17T06:05:00Z",
-  "asOf": "2026-12-16",
-  "value": "3 / 5",
-  "label": "Elevated",
-  "note": "Manual creator update. Informal indicator; not official, live or predictive."
+  "updatedAt": "2026-12-28T06:30:00Z",
+  "asOf": "2026-12-27",
+  "value": "4 / 5",
+  "label": "Quiet",
+  "note": "Manual creator update saved on 2026-12-27. Informal indicator; not official, live or predictive. Fallback until three restaurants report live and usual activity together."
 }
