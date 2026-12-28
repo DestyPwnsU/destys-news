@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-28T04:30:00Z",
+  "updatedAt": "2026-12-28T04:46:11Z",
   "publishedBy": "Desty",
-  "revision": 83,
+  "revision": 84,
   "producer": {
     "name": "Desty's Signal Tracker",
     "version": "0.1.37"
@@ -19,7 +19,7 @@
       "level": "quiet",
       "label": "Quiet",
       "asOf": "2026-12-27T03:03:42Z",
-      "updatedAt": "2026-12-28T04:30:00Z",
+      "updatedAt": "2026-12-28T04:46:11Z",
       "nextUpdateAt": "2026-12-28T05:00:00Z",
       "note": "Saved 4 / 5 on 2026-12-27T03:03:42Z. Fallback until three restaurants report live and usual activity together. 5 is calm and 1 is the busiest step.",
       "source": "Desty's Signal Tracker",
