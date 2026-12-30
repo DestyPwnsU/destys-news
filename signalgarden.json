@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-30T20:06:00Z",
+  "updatedAt": "2026-12-30T20:08:01Z",
   "publishedBy": "Desty",
-  "revision": 146,
+  "revision": 147,
   "producer": {
     "name": "Desty's Signal Tracker",
     "version": "0.1.48"
@@ -19,7 +19,7 @@
       "level": "elevated",
       "label": "Tightened",
       "asOf": "2026-12-30T20:00:00Z",
-      "updatedAt": "2026-12-30T20:06:00Z",
+      "updatedAt": "2026-12-30T20:08:01Z",
       "nextUpdateAt": "2026-12-30T20:30:00Z",
       "note": "Automatic 1 / 5 from 5 restaurants at 179% of usual (median). 5 is calm and 1 is the busiest step. This describes pizza traffic only.",
       "source": "Desty's Signal Tracker",
