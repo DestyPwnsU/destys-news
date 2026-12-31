@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T19:34:56Z",
+  "updatedAt": "2026-12-31T19:49:11Z",
   "publishedBy": "Desty",
-  "revision": 183,
+  "revision": 184,
   "producer": {
     "name": "Desty's Signal Tracker",
-    "version": "0.1.59"
+    "version": "0.1.60"
   },
   "signals": [
     {
@@ -19,7 +19,7 @@
       "level": "elevated",
       "label": "Tightened",
       "asOf": "2026-12-31T19:32:21Z",
-      "updatedAt": "2026-12-31T19:34:56Z",
+      "updatedAt": "2026-12-31T19:49:11Z",
       "nextUpdateAt": "2026-12-31T20:00:00Z",
       "note": "Saved 1 / 5 on 2026-12-31T19:32:21Z. Waiting for a newer live round. 5 is calm and 1 is the busiest step.",
       "source": "Desty's Signal Tracker",
