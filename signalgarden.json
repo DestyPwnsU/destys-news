@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T03:00:00Z",
+  "updatedAt": "2026-12-31T03:17:18Z",
   "publishedBy": "Desty",
-  "revision": 166,
+  "revision": 167,
   "producer": {
     "name": "Desty's Signal Tracker",
     "version": "0.1.52"
@@ -12,16 +12,16 @@
       "id": "doughcon",
       "name": "Doughcon",
       "status": "estimated",
-      "value": 5.0,
+      "value": 1.0,
       "unit": "/ 5",
       "min": 1.0,
       "max": 5.0,
-      "level": "quiet",
-      "label": "Calm",
-      "asOf": "2026-12-31T02:30:00Z",
-      "updatedAt": "2026-12-31T03:00:00Z",
+      "level": "elevated",
+      "label": "Tightened",
+      "asOf": "2026-12-31T03:00:00Z",
+      "updatedAt": "2026-12-31T03:17:18Z",
       "nextUpdateAt": "2026-12-31T03:30:00Z",
-      "note": "Automatic 5 / 5 from 4 restaurants at 0% of usual (median). 5 is calm and 1 is the busiest step. This describes pizza traffic only.",
+      "note": "Automatic 1 / 5 from 3 restaurants at 172% of usual (median). 5 is calm and 1 is the busiest step. This describes pizza traffic only.",
       "source": "Desty's Signal Tracker",
       "credit": "Desty's Signal Tracker"
     }
