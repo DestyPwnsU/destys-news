@@ -1,27 +1,27 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-12-31T20:00:00Z",
+  "updatedAt": "2026-12-31T20:30:00Z",
   "publishedBy": "Desty",
-  "revision": 185,
+  "revision": 186,
   "producer": {
     "name": "Desty's Signal Tracker",
-    "version": "0.1.60"
+    "version": "0.1.61"
   },
   "signals": [
     {
       "id": "doughcon",
       "name": "Doughcon",
       "status": "manual",
-      "value": 1.0,
+      "value": 3.0,
       "unit": "/ 5",
       "min": 1.0,
       "max": 5.0,
       "level": "elevated",
-      "label": "Tightened",
-      "asOf": "2026-12-31T19:32:21Z",
-      "updatedAt": "2026-12-31T20:00:00Z",
-      "nextUpdateAt": "2026-12-31T20:30:00Z",
-      "note": "Saved 1 / 5 on 2026-12-31T19:32:21Z. Waiting for a newer live round. 5 is calm and 1 is the busiest step.",
+      "label": "Elevated",
+      "asOf": "2026-12-31T20:08:36Z",
+      "updatedAt": "2026-12-31T20:30:00Z",
+      "nextUpdateAt": "2026-12-31T21:00:00Z",
+      "note": "Saved 3 / 5 on 2026-12-31T20:08:36Z. Fallback until three restaurants report live and usual activity together. 5 is calm and 1 is the busiest step.",
       "source": "Desty's Signal Tracker",
       "credit": "Desty's Signal Tracker",
       "trend": [
@@ -29,7 +29,8 @@
         4.0,
         5.0,
         1.0,
-        1.0
+        1.0,
+        3.0
       ]
     }
   ]
