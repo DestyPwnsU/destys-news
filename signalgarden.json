@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2027-01-02T04:00:00Z",
+  "updatedAt": "2027-01-02T04:29:59Z",
   "publishedBy": "Desty",
-  "revision": 220,
+  "revision": 221,
   "producer": {
     "name": "Desty's Signal Tracker",
     "version": "0.2.3"
@@ -12,16 +12,16 @@
       "id": "doughcon",
       "name": "Doughcon",
       "status": "manual",
-      "value": 3.0,
+      "value": 1.0,
       "unit": "/ 5",
       "min": 1.0,
       "max": 5.0,
       "level": "elevated",
-      "label": "Elevated",
-      "asOf": "2026-12-31T20:08:36Z",
-      "updatedAt": "2027-01-02T04:00:00Z",
+      "label": "Tightened",
+      "asOf": "2027-01-02T04:17:06Z",
+      "updatedAt": "2027-01-02T04:29:59Z",
       "nextUpdateAt": "2027-01-02T04:30:00Z",
-      "note": "Saved 3 / 5 on 2026-12-31T20:08:36Z. Fallback until three restaurants report live and usual activity together. 5 is calm and 1 is the busiest step.",
+      "note": "Saved 1 / 5 on 2027-01-02T04:17:06Z. Fallback until three restaurants report live and usual activity together. 5 is calm and 1 is the busiest step.",
       "source": "Desty's Signal Tracker",
       "credit": "Desty's Signal Tracker",
       "trend": [
@@ -30,7 +30,8 @@
         5.0,
         1.0,
         1.0,
-        3.0
+        3.0,
+        1.0
       ]
     }
   ]
